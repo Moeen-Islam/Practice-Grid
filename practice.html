@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice -1</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            height: 100%;
+            max-width: 1450px;
+            margin: 0 auto;
+        }
+        h1{
+            text-align: center;
+            font-weight: 400;
+        }
+        .container{
+            height: 100vh;
+            margin: 10px;
+            display: grid;
+            grid-template-columns: repeat(1,1fr) 2fr;
+            column-gap: 10px;
+        }
+        .container div{
+            margin: 10px;
+            border-radius: 10px;
+            height: 80%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container .left{
+            background-color: rgb(189, 188, 188);
+        }
+        .container .right{
+            background-color: rgb(251, 251, 183);
+        }
+
+        @media screen and (max-width: 576px) {
+            .container{
+                display: flex;
+                flex-direction: column;
+            }
+            .container .left{
+                width: 95%;
+                height: 200px;
+            }
+             .container .right{
+                width: 95%;
+                height: 280px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Desktop</h1>
+    <div class="container">
+        <div class="left">
+            <h3>left</h3>
+        </div>
+        <div class="right">
+            <h3>Right</h3>
+        </div>
+    </div>
+</body>
+</html>
